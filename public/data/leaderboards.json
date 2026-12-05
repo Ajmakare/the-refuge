@@ -1,0 +1,66 @@
+{
+  "mostActive": [
+    {
+      "uuid": "123e4567-e89b-12d3-a456-426614174000",
+      "name": "Steve_Builder",
+      "playtime": 7200000,
+      "sessions": 45,
+      "kills": {
+        "mob": 1250,
+        "player": 5
+      },
+      "deaths": 0,
+      "afkTime": 0,
+      "lastSeen": "2025-07-21T23:34:09.754Z",
+      "joinDate": "2025-06-21T23:34:09.754Z"
+    },
+    {
+      "uuid": "456e7890-e89b-12d3-a456-426614174001",
+      "name": "Alex_Miner",
+      "playtime": 6900000,
+      "sessions": 38,
+      "kills": {
+        "mob": 980,
+        "player": 2
+      },
+      "deaths": 0,
+      "afkTime": 0,
+      "lastSeen": "2025-07-20T23:34:09.754Z",
+      "joinDate": "2025-06-06T23:34:09.754Z"
+    }
+  ],
+  "topKillers": [
+    {
+      "uuid": "123e4567-e89b-12d3-a456-426614174000",
+      "name": "Steve_Builder",
+      "playtime": 7200000,
+      "sessions": 45,
+      "kills": {
+        "mob": 1250,
+        "player": 5
+      },
+      "deaths": 0,
+      "afkTime": 0,
+      "activityScore": 0,
+      "lastSeen": "2025-07-21T23:34:09.754Z",
+      "joinDate": "2025-06-21T23:34:09.754Z"
+    },
+    {
+      "uuid": "456e7890-e89b-12d3-a456-426614174001",
+      "name": "Alex_Miner",
+      "playtime": 6900000,
+      "sessions": 38,
+      "kills": {
+        "mob": 980,
+        "player": 2
+      },
+      "deaths": 0,
+      "afkTime": 0,
+      "activityScore": 0,
+      "lastSeen": "2025-07-20T23:34:09.754Z",
+      "joinDate": "2025-06-06T23:34:09.754Z"
+    }
+  ],
+  "mostDeaths": [],
+  "lastUpdated": "2026-12-05T06:45:09.126Z"
+}
